@@ -57,3 +57,5 @@ There has been a change in API in the moveit_msgs port of arm_navigation msgs, a
 9. pcl_conversions: Being used in indigo instead of pcl/conversions.h.
 
 *: Potential difficult issues.
+
+* The visualization of the generated plan is not working probably because of the code I have commented out. Have a look at that.
