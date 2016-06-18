@@ -58,4 +58,15 @@ There has been a change in API in the moveit_msgs port of arm_navigation msgs, a
 
 *: Potential difficult issues.
 
+## Groovy to Indigo
+
+So, there seems to be issues with the distance field being generated. The function that is supposed to return the distance to the nearest obstacles `getDistance` always returns 0.4 (max), meaning it thinks there is not obstacle. 
+
+I am trying to visualize the distance field. `OccupancyGrid` has a function `getVisualization` that returns marker array of the field. It is used via the singleton `OccupancyGridUser' class. `HeuristicMgr` derives from `OccupancyGridUser` as do all heuristcs defined in the `Heuristics` folder (they also derive from `AbstractHeuristic`.
+
+`CollisionSpaceMgr` handles collision checking for the Pr2. It is used via the variable `m_cspace_mgr` and contains a `CollisionSpace` called `m_space`. It also derives from `OccupancyGridUser`.
+
+The `Environment` class contains a `node handle` and instances of the above classes.
+
+`loadMap` and `updateMap` are the functions that update the distance field.
 * The visualization of the generated plan is not working probably because of the code I have commented out. Have a look at that.
