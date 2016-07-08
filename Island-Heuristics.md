@@ -21,9 +21,10 @@ Though 7-8 pairs are enough for base clustering, I need to use more for 7 dimens
 4. Use a state-gaph-only version of meanshift.
 
 **Results**
+
 This is for tableObstacle1
 (Island with 5 islands without tuck-in)
-# total-plan-time initial-solution-planning-time epsilon-1 initial-solution-expansions final-epsilon-planning-time epsilon-2 solution-epsilon expansions solution-cost path-length 
+total-plan-time initial-solution-planning-time epsilon-1 initial-solution-expansions final-epsilon-planning-time epsilon-2 solution-epsilon expansions solution-cost path-length 
 186.23 186.23 50.00 1173.00 186.23 50.00 50.00 1173.00 45294.00 579.00 
 91.48 91.48 50.00 531.00 91.48 50.00 50.00 531.00 26339.00 220.00 
 127.83 127.83 50.00 942.00 127.83 50.00 50.00 942.00 12927.00 181.00 
