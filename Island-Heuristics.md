@@ -1,6 +1,6 @@
 ## 8th July, 2016
 
-** Current Status**
+**Current Status**
 
 *Start-goal pairs* : 7-8
 
