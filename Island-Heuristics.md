@@ -24,6 +24,7 @@ Though 7-8 pairs are enough for base clustering, I need to use more for 7 dimens
 
 This is for tableObstacle1
 (Island with 5 islands without tuck-in)
+
 total-plan-time initial-solution-planning-time epsilon-1 initial-solution-expansions final-epsilon-planning-time epsilon-2 solution-epsilon expansions solution-cost path-length 
 186.23 186.23 50.00 1173.00 186.23 50.00 50.00 1173.00 45294.00 579.00 
 
@@ -46,7 +47,9 @@ total-plan-time initial-solution-planning-time epsilon-1 initial-solution-expans
 12.43 12.43 50.00 62.00 12.43 50.00 50.00 62.00 7131.00 24.00 
 
                        vs
+
 (Default implementation)
+
 122.42 122.42 50.00 2195.00 122.42 50.00 50.00 2195.00 55698.00 573.00 
 
 33.61 33.61 50.00 488.00 33.61 50.00 50.00 488.00 13744.00 211.00 
