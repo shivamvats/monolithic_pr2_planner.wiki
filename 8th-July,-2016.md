@@ -12,7 +12,7 @@ Though 7-8 pairs are enough for base clustering, I need to use more for 7 dimens
 
 **What now?**
 
-1. Firstly, get more states by running meanshift on more paths (10 is too low).
+1. Firstly, get more states by running meanshift on more paths (10 is too low). [ x ]
 
 2. Improve the metric I use to compute the cost to go to an island state. Currently, I am using plain vanilla Euclidean. I can introduce weighted sum of individual differences of angles and take into account the joint angle constraints.
 
