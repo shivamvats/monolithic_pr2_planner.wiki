@@ -6,7 +6,7 @@ The MHA* is a major improvement over single heuristic based A* planners as it ma
 
 2. Once bottlenecks are identified, generate heuristics to navigate through them.
 
-**ICRA submission Deadline** : **10th September**
+**ICRA submission Deadline** : **10th September, 2016**
 
 ##Current Status
 
