@@ -34,8 +34,10 @@ The MHA* is a major improvement over single heuristic based A* planners as it ma
 
 **15th Aug- 21st Aug**
 
+* Test planner on gazebo.
+
 * Buffer period.
 
 **22nd Aug- 28th Aug**
 
-* Start experiments on the PR2 and writing paper.
+* Start doing experiments on the PR2 and writing the paper.
