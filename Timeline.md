@@ -12,7 +12,7 @@ The MHA* is a major improvement over single heuristic based A* planners as it ma
 
 * I have been able to profile searches to identify states on the right path that took a long time to be found, implying the existence of local minima in the vicinity. The expanded state is the way to get out of that minima.
 
-* I have some quite a bit of work on island heuristics to improve search. Given that the states expanded after a lot of search are exits to minima, we can use them to find islands and then generate heuristics. The reason we need to run clustering/mode-finding on top of them (as opposed to taking top n) is that across multiple searches, there could be multiple exits to a large local minima which could decrease our coverage of the map (as there is a restriction on the number of islands we can have). Each cluster center (after clustering) will roughly correspond to distinct a local minimum.
+* I have done quite a bit of work on island heuristics to improve search. Given that the states expanded after a lot of search are exits from local minima, we can use them to find islands and then generate heuristics. The reason we need to run clustering/mode-finding on top of them (as opposed to taking top n) is that across multiple searches, there could be multiple exits to a large local minima which could decrease our coverage of the map (as there is a restriction on the number of islands we can have). Each cluster center (after clustering) will roughly correspond to distinct a local minimum.
 
 ##Future Plan
 
