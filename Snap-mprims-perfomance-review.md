@@ -14,3 +14,5 @@
    Planner: DTS Plus   
    eps: 20    
    Result: Worse than [2]
+
+4. I tried choosing the start of a peak as center of activation circle and end of the peak as island state. However, curiously, the two states seem to be very close.
