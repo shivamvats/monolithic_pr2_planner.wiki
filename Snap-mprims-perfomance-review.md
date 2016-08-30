@@ -18,3 +18,9 @@
 4. I tried choosing the start of a peak as center of activation circle and end of the peak as island state. However, curiously, the two states seem to be very close.
 
 5. Snap mprims work better with plus and unconstrained planners. Increasing the yaw activation radius increases the number of failed collision checkings.
+
+6. Things to try:  
+   * Keep number of islands low (even at the cost of higher activation radius).    
+   * Only use searches from training data which are close to my current search problem for calculating the    island states.  
+   * Use snap primitives only for anchor search.   
+
