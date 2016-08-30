@@ -16,3 +16,5 @@
    Result: Worse than [2]
 
 4. I tried choosing the start of a peak as center of activation circle and end of the peak as island state. However, curiously, the two states seem to be very close.
+
+5. Snap mprims work better with plus and unconstrained planners. Increasing the yaw activation radius increases the number of failed collision checkings.
