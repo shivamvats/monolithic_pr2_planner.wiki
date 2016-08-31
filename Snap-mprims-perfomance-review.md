@@ -24,3 +24,5 @@
    * Only use searches from training data which are close to my current search problem for calculating the    island states.  
    * Use snap primitives only for anchor search.   
 
+7. Base snap motion leads to large improvements. Perhaps, limit the use of full body snap?
+
