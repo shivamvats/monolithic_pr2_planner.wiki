@@ -15,3 +15,8 @@ These `island states` are now used to generate snap motion primitives. I am curr
 2. Base snap   
 
 I keep the `activation radius` of the fullbody snap low and that of the base snap higher. The fullbody helps in aligning the arms, while base snap save time in traversing open spaces.
+
+## Notes:
+
+1. Snap primitives are used only for the anchor heuristic as using it with all heuristics wastes a lot of time in collision checking.   
+2. The Base snap mprim is deactivated near the goal.  
