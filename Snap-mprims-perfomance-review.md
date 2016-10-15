@@ -26,3 +26,6 @@
 
 7. Base snap motion leads to large improvements. Perhaps, limit the use of full body snap?
 
+8. Current conclusions:  
+     * The combination of body, base and arm snaps works best.
+     * Use of distance thresholds for mprims leads to issues when the goal is near a bottleneck. For example, baseSnap is deactivated when search is within threshold, similarly for base adaptive mprim.
