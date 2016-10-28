@@ -25,6 +25,7 @@
    * Use snap primitives only for anchor search.   
 
 7. Base snap motion leads to large improvements. Perhaps, limit the use of full body snap?
+With 10 heuristics, specialized selection of snap mprims (for 0, 1, 2 heuristics) work best. Limit to anchor with 20 heuristics?
 
 8. Current conclusions:  
      * The combination of body, base and arm snaps works best.
